@@ -1,1 +1,5 @@
-theme: jekyll-theme-minimal
+title: Rudy McComb
+description: Writing on platform engineering, AI infrastructure, and scaling engineering organizations.
+url: https://rudymccomb.com
+markdown: kramdown
+plugins: [jekyll-sitemap, jekyll-seo-tag]
