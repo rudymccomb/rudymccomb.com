@@ -243,8 +243,8 @@ instead of taxing. New engineers onboard onto a documented path, seniors
 mentor instead of rescue, and the org chart finally matches the capacity it
 was supposed to buy.
 
-That mapping step is what THNKBIG's Production AI/Kubernetes Readiness
-Assessment does: a paid engagement, typically four to five weeks, time and
+That mapping step is what THNKBIG's [Production AI/Kubernetes Readiness
+Assessment](https://www.thnkbig.com/assessment/) does: a paid engagement, typically four to five weeks, time and
 materials against a scoped proposal. It ends with a plan your team can execute
 with us or without us. I am biased, obviously — it is my firm — but the
 sequence does not depend on who runs it. Map, fix the path, apply seniority,
@@ -269,4 +269,4 @@ the friction is. Write the policy before the practice hardens. Then grow.
 
 If you are deciding whether to hire a platform team, bring in senior help, or
 rebuild the path to production first, that is the conversation worth having
-before the requisitions open: https://www.thnkbig.com/assessment/
+before the requisitions open: https://www.thnkbig.com/contact/
