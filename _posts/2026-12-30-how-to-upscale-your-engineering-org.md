@@ -2,6 +2,8 @@
 layout: post
 title: "How to Upscale Your Engineering Org"
 date: 2026-12-30
+redirect_from:
+  - /2026/12/30/how-to-upscale-your-engineering-org.html
 ---
 
 
